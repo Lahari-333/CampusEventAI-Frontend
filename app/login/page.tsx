@@ -10,7 +10,7 @@ export default function Login() {
   const router = useRouter();
 
   const login = async () => {
-    const res = await fetch("https://campuseventai-backend.onrender.com/login")
+    const res = await fetch("https://campuseventai-backend.onrender.com/login",
       {
         method: "POST",
         headers: {

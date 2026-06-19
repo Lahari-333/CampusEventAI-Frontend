@@ -31,7 +31,7 @@ export default function OrganizerPage() {
 
  const publishEvent = async () => {
 
-  const res = await fetch("https://campuseventai-backend.onrender.com/events/add"),
+  const res = await fetch("https://campuseventai-backend.onrender.com/events/add",
     {
       method: "POST",
       headers: {

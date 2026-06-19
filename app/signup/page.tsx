@@ -7,7 +7,7 @@ export default function Signup() {
   const [password, setPassword] = useState("");
 const [role, setRole] = useState("USER");
   const signup = async () => {
-    const res = await fetch("https://campuseventai-backend.onrender.com/signup"), {
+    const res = await fetch("https://campuseventai-backend.onrender.com/signup", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
