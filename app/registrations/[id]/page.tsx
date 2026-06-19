@@ -14,7 +14,7 @@ export default function RegistrationPage() {
   const register = async () => {
 
     const res = await fetch(
-      "http://localhost:8080/register",
+      "https://campuseventai-backend.onrender.com/register",
       {
         method: "POST",
         headers: {

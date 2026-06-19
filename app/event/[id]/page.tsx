@@ -20,7 +20,7 @@ export default function EventDetails({
 
       setEventId(resolvedParams.id);
 
-      fetch(`http://localhost:8080/events/${resolvedParams.id}`)
+      fetch(`https://campuseventai-backend.onrender.com/events/${resolvedParams.id}`)
         .then((res) => res.json())
         .then((data) => setEvent(data))
         .catch((err) => console.error(err));
@@ -35,7 +35,7 @@ export default function EventDetails({
       return;
     }
 
-    await fetch("http://localhost:8080/register", {
+await fetch("https://campuseventai-backend.onrender.com/register", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

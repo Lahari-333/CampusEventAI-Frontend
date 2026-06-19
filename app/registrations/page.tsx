@@ -6,7 +6,7 @@ export default function Registrations() {
   const [registrations, setRegistrations] = useState<any[]>([]);
 
   useEffect(() => {
-    fetch("http://localhost:8080/registrations")
+   fetch("https://campuseventai-backend.onrender.com/registrations")
       .then((res) => res.json())
       .then((data) => setRegistrations(data));
   }, []);
