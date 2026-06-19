@@ -1,37 +1,201 @@
-This is the backend github repository link : https://github.com/Lahari-333/CampusEventAI-Backend.git
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎓 Campus Event AI
 
-## Getting Started
+A full-stack Campus Event Management Platform that enables students to discover and register for campus events while allowing organizers and administrators to manage events efficiently.
 
-First, run the development server:
+## 🚀 Live Demo
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Frontend:
+https://campus-event-ai-frontend-r3py.vercel.app/
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Backend API:
+https://campuseventai-backend.onrender.com/
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Backend Repository:
+https://github.com/Lahari-333/CampusEventAI-Backend
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 📌 Overview
 
-To learn more about Next.js, take a look at the following resources:
+Campus Event AI is a role-based event management platform designed to simplify the organization and participation of campus events.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The application allows:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Students to browse and register for events.
+- Organizers to create and publish events.
+- Administrators to monitor registrations and manage the platform.
 
-## Deploy on Vercel
+The project follows a full-stack architecture using Next.js for the frontend, Spring Boot for backend services, and PostgreSQL for persistent data storage.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## ✨ Features
+
+### 👨‍🎓 Student Module
+- View all available events
+- Access detailed event information
+- Register for events
+- Track event registrations
+
+### 🎯 Organizer Module
+- Create new events
+- Publish events
+- Manage event information
+
+### 👨‍💼 Admin Module
+- View all registrations
+- Monitor platform activity
+- Manage event registrations
+
+### 🔐 Authentication
+- User Signup
+- User Login
+- Role-Based Access Control
+- Student, Organizer, and Admin Roles
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+
+### Backend
+- Spring Boot
+- Java
+- Spring Data JPA
+- REST APIs
+
+### Database
+- PostgreSQL
+- Neon PostgreSQL
+
+### Deployment
+- Vercel (Frontend)
+- Render (Backend)
+
+### Version Control
+- Git
+- GitHub
+
+---
+
+## 🏗️ System Architecture
+
+Frontend (Next.js + React)
+        ↓
+REST APIs
+        ↓
+Backend (Spring Boot)
+        ↓
+PostgreSQL Database (Neon)
+
+---
+
+## 📡 REST API Endpoints
+
+### Events
+
+| Method | Endpoint |
+|----------|----------|
+| GET | /events |
+| GET | /events/{id} |
+| POST | /events/add |
+| PUT | /events/{id} |
+| DELETE | /events/{id} |
+
+### Authentication
+
+| Method | Endpoint |
+|----------|----------|
+| POST | /signup |
+| POST | /login |
+
+### Registrations
+
+| Method | Endpoint |
+|----------|----------|
+| POST | /register |
+| GET | /registrations |
+
+---
+
+## 💾 Database Entities
+
+### User
+- id
+- username
+- password
+- role
+
+### Event
+- id
+- event
+- location
+- date
+
+### Registration
+- id
+- studentName
+- email
+- eventId
+
+---
+
+## 🌐 Deployment
+
+### Frontend Deployment
+Hosted on Vercel:
+
+https://campus-event-ai-frontend-r3py.vercel.app/
+
+### Backend Deployment
+Hosted on Render:
+
+https://campuseventai-backend.onrender.com/
+
+### Database
+Hosted on Neon PostgreSQL
+
+---
+
+## 🎯 Sample Events
+
+- GDG Cloud Study Jam
+- AI & ML Workshop
+- Web Development Bootcamp
+- Campus Coding Challenge
+
+---
+
+## 📚 Key Concepts Demonstrated
+
+- Full-Stack Development
+- REST API Development
+- Role-Based Authentication
+- Spring Boot Backend Development
+- React & Next.js Development
+- PostgreSQL Database Integration
+- CRUD Operations
+- Cloud Deployment
+- Client-Server Architecture
+- State Management
+- Responsive UI Design
+
+---
+
+## 👩‍💻 Author
+
+Lahari Tummala
+
+GitHub:
+https://github.com/Lahari-333
+
+LinkedIn:
+(Add your LinkedIn URL)
+
+---
+⭐ If you found this project useful, consider giving it a star.
