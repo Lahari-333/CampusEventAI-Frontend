@@ -14,12 +14,12 @@ export default function OrganizerPage() {
 
   useEffect(() => {
 
-  const admin = localStorage.getItem("admin");
+  //const admin = localStorage.getItem("admin");
 
-  if (!admin) {
-    router.push("/login");
-    return;
-  }
+  //if (!admin) {
+    //router.push("/login");
+   // return;
+ // }
 
   const savedEvents = localStorage.getItem("events");
 
